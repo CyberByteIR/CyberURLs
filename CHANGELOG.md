@@ -2,6 +2,12 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.1.16 — 2026-11-17
+
+### Changed
+
+- DHS HSIN – CYMC and DHS HSIN – CIN (Federal & Fusion Portals) now point to the site roots `hsin.dhs.gov/dhs/cymc` and `hsin.dhs.gov/collab/CIN`, dropping the `/Pages/default.aspx` suffix.
+
 ## v2.1.15 — 2026-10-15
 
 ### Added
