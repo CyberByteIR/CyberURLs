@@ -27,8 +27,8 @@ Single-file, offline-capable link dashboard for OSINT and cyber investigation re
 | Malware & Threat Intel | 17 | Threat Intelligence Platforms · File & Sample Analysis · Sample & Hash Repositories · Breach & Credential Data |
 | Ransomware | 6 | Leak Site Trackers · Identification & Decryption · Group Intelligence |
 | Cryptocurrency | 13 | Investigation Platforms · Block Explorers · Wallet & Key Tools · Attribution & Abuse Reporting · Reference |
-| OSINT & People | 12 | People & Identity · Social Media · Vehicles · Tool Collections |
-| LE Databases | 13 | Commercial Data Aggregators · Criminal Justice Systems · Federal & Fusion Portals |
+| OSINT & People | 11 | People & Identity · Social Media · Vehicles · Tool Collections |
+| LE Databases | 14 | Commercial Data Aggregators · Criminal Justice Systems · Federal & Fusion Portals |
 | Legal Process | 9 | Provider Legal Process Portals · Templates & Reference |
 | Mobile & Device | 14 | Tool Support & Compatibility · Device Identification · Phone Numbers & Carriers · CDR & Tower Analysis · Community & Technique |
 | Forensic Tools | 22 | Vendor Portals & Downloads · Open-Source Forensic Tools · Encoding, Regex & Data Utilities · Passwords & Hash Cracking |

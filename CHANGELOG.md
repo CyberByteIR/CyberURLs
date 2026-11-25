@@ -2,6 +2,18 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.1.17 — 2026-11-25
+
+### Added
+
+- DHS National Cyber Situational Awareness Room (`share.dhs.gov/cyber`) under LE Databases → Federal & Fusion Portals, after the HSIN entries. Confirmed reachable (`200`) before adding.
+
+### Removed
+
+- Take It Down (NCMEC / FTC) from OSINT & People → People & Identity. It is a content-removal service for victims, not an OSINT resource.
+
+OSINT & People goes 12 to 11 and LE Databases 13 to 14; the total stays at 176 resources.
+
 ## v2.1.16 — 2026-11-17
 
 ### Changed
