@@ -2,6 +2,12 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.1.18 — 2026-11-25
+
+### Changed
+
+- Shortened the display name of DHS National Cyber Situational Awareness Room to "DHS Nat'l Cyber Sit. Aware. Room" so the `share.dhs.gov` host label is no longer pushed out of alignment in Federal & Fusion Portals.
+
 ## v2.1.17 — 2026-11-25
 
 ### Added
