@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-3r7tDOZ5xC3rG7aMlT9oe4wFyXSY6lVb9VwYboWBT3A='; style-src 'sha256-TmnGIrmrbIVPuP/1iBxgHcP9gvFDASR23P53dZ3C5WM=' 'sha256-xpQzt3mZl/lBqP5bxPmotVPvnEyiFMmxIF+p24RFrsY='; font-src data:; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-3r7tDOZ5xC3rG7aMlT9oe4wFyXSY6lVb9VwYboWBT3A='; style-src 'sha256-TmnGIrmrbIVPuP/1iBxgHcP9gvFDASR23P53dZ3C5WM=' 'sha256-S0ghxQxW1F45SA+A7Kjm1tQBp//mvEaymUCqClYe99o='; font-src data:; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="version" content="2.2.1">
+<meta name="version" content="2.2.2">
 <meta name="referrer" content="no-referrer">
 <title>OSINT & Cyber Investigation Resources</title>
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -38,6 +38,8 @@
     --text:       #cdd6f4;
     --text-dim:   #6c7a9c;
     --text-muted: #3a4a6a;
+    --text-label: #8fa3cc;
+    --text-host:  #7b8ab0;
     --gold:       #f5a623;
     --red:        #e05252;
     --green:      #3dd68c;
@@ -262,12 +264,12 @@
 
   .sub-label {
     font-family: var(--mono);
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 1.2px;
     text-transform: uppercase;
-    color: var(--text-muted);
+    color: var(--text-label);
     background: var(--bg2);
-    padding: 5px 14px 4px;
+    padding: 6px 14px 5px;
     border-bottom: 1px solid var(--border);
     border-left: 2px solid var(--border-act);
   }
@@ -333,12 +335,13 @@
 
   .link-host {
     font-family: var(--mono);
-    font-size: 9px;
-    color: var(--text-muted);
+    font-size: 10px;
+    color: var(--text-host);
     margin-left: auto;
     padding-left: 8px;
-    flex-shrink: 0;
-    max-width: 120px;
+    flex-shrink: 1;
+    min-width: 0;
+    max-width: 133px;
     overflow: hidden;
     text-overflow: ellipsis;
   }
@@ -475,7 +478,7 @@
     .cat-header  { padding: 12px 14px 11px; }
     .link-item a { padding: 11px 14px; font-size: 13px; }
     .sub-label   { padding: 7px 14px 6px; }
-    .link-host   { max-width: 92px; font-size: 8.5px; }
+    .link-host   { max-width: 108px; }
 
     /* A sticky footer costs too much of a phone viewport. */
     footer {
@@ -896,7 +899,7 @@
   <span class="sep">|</span>
   <span>12 categories</span>
   <span class="sep">|</span>
-  <span id="version">v2.2.1</span>
+  <span id="version">v2.2.2</span>
   <span class="sep">|</span>
   <a class="footer-link" href="https://github.com/CyberByteIR/CyberURLs" target="_blank" rel="noopener">source &#8599;</a>
   <span class="sep">|</span>

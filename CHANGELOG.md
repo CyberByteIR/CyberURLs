@@ -2,6 +2,17 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.2.2 — 2026-12-22
+
+### Changed
+
+- Subcategory titles are lighter and larger (contrast 2.1:1 to 7.3:1, 9px to 11px).
+- Host labels are lighter and larger (contrast 2.0:1 to 5.2:1, 9px to 10px; 8.5px to 10px on phones).
+
+### Fixed
+
+- Long host labels ran past the right margin on narrower screens. They now shorten with an ellipsis.
+
 ## v2.2.1 — 2026-12-22
 
 ### Changed
