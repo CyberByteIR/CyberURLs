@@ -2,6 +2,27 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.2.0 — 2026-12-22
+
+### Added
+
+- Hosting at https://cyber.jeremybrice.com/. `deploy/deploy.ps1` uploads the tagged release over SFTP with a pinned host key and credentials from the DPAPI store, then verifies the live site.
+- `.htaccess` for the new host: HTTPS redirect, framing blocked, and `no-referrer` and cross-origin isolation headers.
+
+### Changed
+
+- Chainalysis Field (`field.chainalysis.com`, no longer resolves) replaced with Chainalysis Rapid (`rapid.chainalysis.com`).
+- Panel headers use one shared click listener instead of inline `onclick` attributes, and the script counts resources itself instead of using a hard-coded total.
+
+### Security
+
+- Content Security Policy that allows only the page's own style and script blocks, by SHA-256 hash.
+- `no-referrer` policy, so linked sites no longer see that a visitor came from this page.
+- Removed the Google Fonts import. The page now makes no external requests and uses installed system fonts.
+- `.gitignore` covers local assistant files and stray credential files.
+
+The total stays at 176 resources.
+
 ## v2.1.18 — 2026-11-25
 
 ### Changed

@@ -2,15 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-3r7tDOZ5xC3rG7aMlT9oe4wFyXSY6lVb9VwYboWBT3A='; style-src 'sha256-xpQzt3mZl/lBqP5bxPmotVPvnEyiFMmxIF+p24RFrsY='; img-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="version" content="2.1.18">
+<meta name="version" content="2.2.0">
+<meta name="referrer" content="no-referrer">
 <title>OSINT & Cyber Investigation Resources</title>
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow:wght@300;400;500;600;700&display=swap');
-
   :root {
     --bg:         #0b0e14;
     --bg2:        #0f1420;
@@ -27,8 +27,8 @@
     --gold:       #f5a623;
     --red:        #e05252;
     --green:      #3dd68c;
-    --mono:       'Share Tech Mono', monospace;
-    --sans:       'Barlow', sans-serif;
+    --mono:       'Share Tech Mono', Consolas, 'Cascadia Mono', Menlo, monospace;
+    --sans:       'Barlow', 'Segoe UI', system-ui, sans-serif;
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -507,7 +507,7 @@
 
   <!-- NETWORK & INFRA -->
   <div class="cat-panel cat-net" data-cat="cat-net">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">🌐</div>
       <div class="cat-label">Network &amp; Infra</div>
       <div class="cat-count">34</div>
@@ -560,7 +560,7 @@
 
   <!-- MALWARE & THREAT INTEL -->
   <div class="cat-panel cat-mal" data-cat="cat-mal">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">☣</div>
       <div class="cat-label">Malware &amp; Threat Intel</div>
       <div class="cat-count">17</div>
@@ -593,7 +593,7 @@
 
   <!-- RANSOMWARE -->
   <div class="cat-panel cat-ransom" data-cat="cat-ransom">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">🔒</div>
       <div class="cat-label">Ransomware</div>
       <div class="cat-count">6</div>
@@ -614,7 +614,7 @@
 
   <!-- CRYPTOCURRENCY -->
   <div class="cat-panel cat-crypto" data-cat="cat-crypto">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">₿</div>
       <div class="cat-label">Cryptocurrency</div>
       <div class="cat-count">13</div>
@@ -623,7 +623,7 @@
     <div class="link-list">
       <div class="sub-label">Investigation Platforms</div>
       <div class="link-item"><a href="https://reactor.chainalysis.com/graphs/list" target="_blank" rel="noopener"><span class="link-dot"></span>Chainalysis Reactor<span class="link-host">reactor.chainalysis.com</span></a></div>
-      <div class="link-item"><a href="https://field.chainalysis.com/search" target="_blank" rel="noopener"><span class="link-dot"></span>Chainalysis Field<span class="link-host">field.chainalysis.com</span></a></div>
+      <div class="link-item"><a href="https://rapid.chainalysis.com/" target="_blank" rel="noopener"><span class="link-dot"></span>Chainalysis Rapid<span class="link-host">rapid.chainalysis.com</span></a></div>
       <div class="link-item"><a href="https://my.trmlabs.com/home" target="_blank" rel="noopener"><span class="link-dot"></span>TRM Labs<span class="link-host">my.trmlabs.com</span></a></div>
       <div class="link-item"><a href="https://app.deconflict.com/dashboard" target="_blank" rel="noopener"><span class="link-dot"></span>Deconflict<span class="link-host">app.deconflict.com</span></a></div>
       <div class="sub-label">Block Explorers</div>
@@ -644,7 +644,7 @@
 
   <!-- OSINT & PEOPLE -->
   <div class="cat-panel cat-osint" data-cat="cat-osint">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">🔍</div>
       <div class="cat-label">OSINT &amp; People</div>
       <div class="cat-count">11</div>
@@ -671,7 +671,7 @@
 
   <!-- LE DATABASES -->
   <div class="cat-panel cat-db" data-cat="cat-db">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">🗄</div>
       <div class="cat-label">LE Databases</div>
       <div class="cat-count">14</div>
@@ -700,7 +700,7 @@
 
   <!-- LEGAL PROCESS -->
   <div class="cat-panel cat-legal" data-cat="cat-legal">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">⚖</div>
       <div class="cat-label">Legal Process</div>
       <div class="cat-count">9</div>
@@ -723,7 +723,7 @@
 
   <!-- MOBILE & DEVICE -->
   <div class="cat-panel cat-cell" data-cat="cat-cell">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">📱</div>
       <div class="cat-label">Mobile &amp; Device</div>
       <div class="cat-count">14</div>
@@ -754,7 +754,7 @@
 
   <!-- FORENSIC TOOLS -->
   <div class="cat-panel cat-sw" data-cat="cat-sw">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">🛠</div>
       <div class="cat-label">Forensic Tools</div>
       <div class="cat-count">22</div>
@@ -792,7 +792,7 @@
 
   <!-- REFERENCE & MISC -->
   <div class="cat-panel cat-misc" data-cat="cat-misc">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">📎</div>
       <div class="cat-label">Reference &amp; Misc</div>
       <div class="cat-count">2</div>
@@ -807,7 +807,7 @@
 
   <!-- TRAINING & CERTS -->
   <div class="cat-panel cat-train" data-cat="cat-train">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">🎓</div>
       <div class="cat-label">Training &amp; Certs</div>
       <div class="cat-count">22</div>
@@ -845,7 +845,7 @@
 
   <!-- INDIANA -->
   <div class="cat-panel cat-in" data-cat="cat-in">
-    <div class="cat-header" onclick="togglePanel(this)">
+    <div class="cat-header">
       <div class="cat-icon">🏛</div>
       <div class="cat-label">Indiana</div>
       <div class="cat-count">12</div>
@@ -882,7 +882,7 @@
   <span class="sep">|</span>
   <span>12 categories</span>
   <span class="sep">|</span>
-  <span id="version">v2.1.18</span>
+  <span id="version">v2.2.0</span>
   <span class="sep">|</span>
   <a class="footer-link" href="https://github.com/CyberByteIR/CyberURLs" target="_blank" rel="noopener">source &#8599;</a>
   <span class="sep">|</span>
@@ -901,13 +901,14 @@
   setInterval(updateClock, 1000);
 
   // Collapse toggle
-  function togglePanel(header) {
-    const panel = header.closest('.cat-panel');
-    panel.classList.toggle('collapsed');
-  }
+  document.getElementById('grid').addEventListener('click', e => {
+    const header = e.target.closest('.cat-header');
+    if (header) header.closest('.cat-panel').classList.toggle('collapsed');
+  });
 
   // Search filter
   const searchInput = document.getElementById('search');
+  const totalResources = document.querySelectorAll('.link-item').length;
   let activeFilter = 'all';
 
   function applyFilters() {
@@ -959,7 +960,7 @@
     });
 
     document.getElementById('result-count').textContent =
-      query ? `${visible} match${visible !== 1 ? 'es' : ''}` : '176 resources';
+      query ? `${visible} match${visible !== 1 ? 'es' : ''}` : `${totalResources} resources`;
   }
 
   searchInput.addEventListener('input', applyFilters);

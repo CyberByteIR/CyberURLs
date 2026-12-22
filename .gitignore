@@ -15,3 +15,12 @@ desktop.ini
 config.local.*
 *.key
 *.pem
+
+# Claude Code (local only)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# SFTP credentials live only in the CyberByte.Creds DPAPI store; these are a guard
+SFTP_Creds*.txt
+*.cred

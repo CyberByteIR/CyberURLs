@@ -1,6 +1,6 @@
 # CyberURLs
 
-**Live:** https://cyberbyteir.github.io/CyberURLs/
+**Live:** https://cyber.jeremybrice.com/
 
 Single-file, offline-capable link dashboard for OSINT and cyber investigation resources.
 
@@ -50,10 +50,12 @@ Last verified **2026-09-28** (automated HTTP probe, redirects followed).
 
 ## Notes
 
-- The page is self-contained HTML/CSS/JS. The only external request is a Google Fonts stylesheet; without network access it falls back to system monospace and sans-serif fonts and remains fully functional.
+- The page is self-contained HTML/CSS/JS. It makes no external requests: text uses locally installed system fonts, and a `no-referrer` policy keeps linked sites from seeing that a visitor came from this page.
 - Several linked resources are restricted portals (law enforcement, vendor, or subscription) and require existing credentials. No credentials are stored in this repository.
 - Link rot is expected in this problem space. Verify before relying on any entry.
 
 ## Editing
 
-Add a resource by copying an existing `.link-item` row into the relevant `.sub-label` group inside a `.link-list`, then update that panel's `.cat-count`, the footer `resources` total, and the fallback count in the `applyFilters()` function.
+Add a resource by copying an existing `.link-item` row into the relevant `.sub-label` group inside a `.link-list`, then update that panel's `.cat-count` and the footer `resources` total.
+
+Adding or editing links needs no other change. Editing anything inside the `<style>` or `<script>` block does: the Content Security Policy in the page head allows only the exact contents of those two blocks, by SHA-256 hash. After such an edit the browser blocks the changed block and prints the new `sha256-...` value in its developer console; paste that value over the old one in the policy. Inline `style="..."` and `onclick="..."` attributes are blocked by design.
