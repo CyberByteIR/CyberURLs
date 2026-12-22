@@ -23,8 +23,8 @@ Single-file, offline-capable link dashboard for OSINT and cyber investigation re
 
 | Category | Count | Subcategories |
 |---|---|---|
-| Network & Infra | 34 | IP Lookup & Geolocation · IP Reputation, Proxy & Tor · Domain, URL & Site Analysis · Email Header Analysis · Attack Surface & Recon · Wireless & Hardware IDs · Peer-to-Peer & Tracking |
-| Malware & Threat Intel | 18 | Threat Intelligence Platforms · File & Sample Analysis · Sample & Hash Repositories · Breach & Credential Data |
+| Network & Infra | 35 | IP Lookup & Geolocation · IP Reputation, Proxy & Tor · Domain, URL & Site Analysis · Email Header Analysis · Attack Surface & Recon · Wireless & Hardware IDs · Peer-to-Peer & Tracking |
+| Malware & Threat Intel | 17 | Threat Intelligence Platforms · File & Sample Analysis · Sample & Hash Repositories · Breach & Credential Data |
 | Ransomware | 6 | Leak Site Trackers · Identification & Decryption · Group Intelligence |
 | Cryptocurrency | 13 | Investigation Platforms · Block Explorers · Wallet & Key Tools · Attribution & Abuse Reporting · Reference |
 | OSINT & People | 12 | People & Identity · Social Media · Vehicles · Tool Collections |

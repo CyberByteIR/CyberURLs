@@ -2,6 +2,15 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.2.4 — 2026-12-22
+
+### Changed
+
+- IoC Enrichment Tool (ICET) moved from Malware & Threat Intel → Threat Intelligence Platforms to the top of Network & Infra, above the first subcategory, because it spans several of them.
+- DeFlock ALPR Map now links to the site root (`maps.deflock.org`) instead of a preset Indiana view, and "(IN)" is dropped from its name.
+
+Network & Infra goes 34 to 35 and Malware & Threat Intel 18 to 17; the total stays at 169 resources.
+
 ## v2.2.3 — 2026-12-22
 
 ### Added
