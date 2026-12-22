@@ -2,6 +2,23 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.2.3 — 2026-12-22
+
+### Added
+
+- IoC Enrichment Tool (ICET, `icet.jeremybrice.com`) under Malware & Threat Intel → Threat Intelligence Platforms, marked as an author favorite. Sign-in required; confirmed reachable (`200`) before adding.
+
+### Changed
+
+- DeFlock ALPR Map moved from Indiana → Vehicles & Geography to OSINT & People → Vehicles.
+- IMEI.info and DFIR Dominican are now marked as author favorites; RansomLook no longer is.
+
+### Removed
+
+- The CompTIA & Vendor Certification subcategory and its 8 links from Training & Certs.
+
+Malware & Threat Intel goes 17 to 18, OSINT & People 11 to 12, Training & Certs 22 to 14, Indiana 12 to 11, favorites 14 to 16, subcategories 46 to 45, and the total to 169 resources.
+
 ## v2.2.2 — 2026-12-22
 
 ### Changed

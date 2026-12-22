@@ -4,7 +4,7 @@
 
 Single-file, offline-capable link dashboard for OSINT and cyber investigation resources.
 
-**176 resources across 12 categories and 46 subcategories.** Open [`index.html`](index.html) in any browser — no build step, no server, no dependencies to install.
+**169 resources across 12 categories and 45 subcategories.** Open [`index.html`](index.html) in any browser — no build step, no server, no dependencies to install.
 
 ## Features
 
@@ -24,17 +24,17 @@ Single-file, offline-capable link dashboard for OSINT and cyber investigation re
 | Category | Count | Subcategories |
 |---|---|---|
 | Network & Infra | 34 | IP Lookup & Geolocation · IP Reputation, Proxy & Tor · Domain, URL & Site Analysis · Email Header Analysis · Attack Surface & Recon · Wireless & Hardware IDs · Peer-to-Peer & Tracking |
-| Malware & Threat Intel | 17 | Threat Intelligence Platforms · File & Sample Analysis · Sample & Hash Repositories · Breach & Credential Data |
+| Malware & Threat Intel | 18 | Threat Intelligence Platforms · File & Sample Analysis · Sample & Hash Repositories · Breach & Credential Data |
 | Ransomware | 6 | Leak Site Trackers · Identification & Decryption · Group Intelligence |
 | Cryptocurrency | 13 | Investigation Platforms · Block Explorers · Wallet & Key Tools · Attribution & Abuse Reporting · Reference |
-| OSINT & People | 11 | People & Identity · Social Media · Vehicles · Tool Collections |
+| OSINT & People | 12 | People & Identity · Social Media · Vehicles · Tool Collections |
 | LE Databases | 14 | Commercial Data Aggregators · Criminal Justice Systems · Federal & Fusion Portals |
 | Legal Process | 9 | Provider Legal Process Portals · Templates & Reference |
 | Mobile & Device | 14 | Tool Support & Compatibility · Device Identification · Phone Numbers & Carriers · CDR & Tower Analysis · Community & Technique |
 | Forensic Tools | 22 | Vendor Portals & Downloads · Open-Source Forensic Tools · Encoding, Regex & Data Utilities · Passwords & Hash Cracking |
 | Reference & Misc | 2 | General |
-| Training & Certs | 22 | Forensics & IR Training · Law Enforcement Academies · CompTIA & Vendor Certification · Networking Fundamentals |
-| Indiana | 12 | Courts & Case Records · Corrections & Warrants · Vehicles & Geography · State Agency Forms & Programs |
+| Training & Certs | 14 | Forensics & IR Training · Law Enforcement Academies · Networking Fundamentals |
+| Indiana | 11 | Courts & Case Records · Corrections & Warrants · Vehicles & Geography · State Agency Forms & Programs |
 
 ## Link status
 
