@@ -50,7 +50,7 @@ Last verified **2026-09-28** (automated HTTP probe, redirects followed).
 
 ## Notes
 
-- The page is self-contained HTML/CSS/JS. It makes no external requests: text uses locally installed system fonts, and a `no-referrer` policy keeps linked sites from seeing that a visitor came from this page.
+- The page is self-contained HTML/CSS/JS. It makes no external requests: the fonts are embedded in the page (originals and licenses in [`fonts/`](fonts/)), and a `no-referrer` policy keeps linked sites from seeing that a visitor came from this page.
 - Several linked resources are restricted portals (law enforcement, vendor, or subscription) and require existing credentials. No credentials are stored in this repository.
 - Link rot is expected in this problem space. Verify before relying on any entry.
 
@@ -58,4 +58,4 @@ Last verified **2026-09-28** (automated HTTP probe, redirects followed).
 
 Add a resource by copying an existing `.link-item` row into the relevant `.sub-label` group inside a `.link-list`, then update that panel's `.cat-count` and the footer `resources` total.
 
-Adding or editing links needs no other change. Editing anything inside the `<style>` or `<script>` block does: the Content Security Policy in the page head allows only the exact contents of those two blocks, by SHA-256 hash. After such an edit the browser blocks the changed block and prints the new `sha256-...` value in its developer console; paste that value over the old one in the policy. Inline `style="..."` and `onclick="..."` attributes are blocked by design.
+Adding or editing links needs no other change. Editing anything inside the two `<style>` blocks (embedded fonts, then page styles) or the `<script>` block does: the Content Security Policy in the page head allows only the exact contents of those three blocks, by SHA-256 hash. After such an edit the browser blocks the changed block and prints the new `sha256-...` value in its developer console; paste that value over the old one in the policy. Inline `style="..."` and `onclick="..."` attributes are blocked by design.

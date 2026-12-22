@@ -2,6 +2,14 @@
 
 All notable changes to CyberURLs are documented here.
 
+## v2.2.1 — 2026-12-22
+
+### Changed
+
+- Share Tech Mono and Barlow are back, embedded in the page (Latin subset) instead of loaded from Google Fonts. The page still makes no external requests. Original files and SIL Open Font License texts are in `fonts/`.
+- The Content Security Policy allows embedded fonts only (`font-src data:`) and hashes the new font style block.
+- The old GitHub Pages address now redirects to https://cyber.jeremybrice.com/, from the `pages-redirect` branch.
+
 ## v2.2.0 — 2026-12-22
 
 ### Added
